@@ -1,10 +1,6 @@
 ## Eithan Samoun
 
-MSc student in Earth Observation & Remote Sensing, in Strasbourg. Deep learning and
-geospatial data engineering.
-
-**Looking for a 6-month internship, March to September 2027**, in Earth observation or
-geospatial AI.
+MSc student in Earth Observation & Remote Sensing. Deep learning and geospatial data engineering.
 
 ### Dark vessel detection
 
