@@ -9,8 +9,8 @@ undeclared. Supervised object detection and self-supervised embeddings on radar,
 full-scene georeferenced inference, spatio-temporal fusion with declared positions, and a
 spatial analysis of where undeclared traffic concentrates.
 
-[The code](https://github.com/esamoun/dark-vessel-detection) ·
-[the detections on a map](https://esamoun.github.io/dark-vessel-detection/)
+[The code](https://github.com/ai-than/dark-vessel-detection) ·
+[the detections on a map](https://ai-than.github.io/dark-vessel-detection/)
 
 ### Satellite image registration
 
@@ -21,8 +21,8 @@ evaluated once on two landscapes it never saw: 0.069 px against 0.095 px for the
 pretrained model, and no pair failed. A command that registers a pair of your own, int8
 ONNX models, and a container image.
 
-[The code](https://github.com/esamoun/ai-satellite-image-registration) ·
-[the demo](https://esamoun.github.io/ai-satellite-image-registration/)
+[The code](https://github.com/ai-than/ai-satellite-image-registration) ·
+[the demo](https://ai-than.github.io/ai-satellite-image-registration/)
 
 ### Tools
 
