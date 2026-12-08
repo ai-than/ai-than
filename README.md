@@ -1,4 +1,3 @@
-## Eithan Samoun
 
 MSc student in Earth Observation & Remote Sensing. Deep learning and geospatial data engineering.
 
